@@ -2,3 +2,17 @@ p{
     color:blue;
     text-decoration-line:overline;
 }
+@keyframes myan{
+    0%{background-color: blue;top:0px;}
+    50%{background-color: brown;left:50px;}
+    100%{background-color: bisque;left:0px;}
+}
+div{
+    min-width:300px;
+    min-height: 300px;
+    position: relative;
+    border:2px solid aquamarine; 
+    animation-name: myan;
+    animation-duration: 2s;
+    animation-iteration-count: 2;
+}
